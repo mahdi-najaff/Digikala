@@ -1,0 +1,36 @@
+// !---------- width projects------- >
+.containerx2 {
+  width: 90vw;
+  margin: auto;
+}
+
+//! -----------flex clasess------------->
+.flex-center {
+  @include centerizeTag();
+}
+.flex-between {
+  @include centerizeTag($justify: space-between);
+}
+.flex-around {
+  @include centerizeTag($justify: space-around);
+}
+.position-center {
+  @include positionCenter();
+}
+.pointer {
+  cursor: pointer;
+}
+.text-justify{
+  text-align: justify;
+}
+
+//! -----------lineBreak clasess------------->
+.line-break1 {
+  @include lineBreak(1);
+}
+.line-break2 {
+  @include lineBreak();
+}
+.line-break3 {
+  @include lineBreak(3);
+}

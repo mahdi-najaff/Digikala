@@ -1,0 +1,12 @@
+//!----------------- Custom Spacer Map---------------->
+$custom-spacer: (
+  5: $spacer * 2,
+  6: $spacer * 2.5,
+  7: $spacer * 3,
+  8: $spacer * 3.5,
+  9: $spacer * 4,
+  10: $spacer * 5,
+  11: $spacer * 6,
+  12: $spacer * 7,
+);
+$spacers: map-merge($spacers, $custom-spacer);

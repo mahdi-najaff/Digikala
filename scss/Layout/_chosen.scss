@@ -1,0 +1,42 @@
+.chosen {
+  &__item{
+    margin-bottom: 1.5rem;
+    height: 75% !important;
+  }
+  &__content{
+    @include Responsive(tablet){
+    
+      border-radius: 0 !important;
+      
+      border-left: 0 !important;
+      border-right: 0 !important;
+    }
+    &-item{
+      display: flex;
+      flex-direction: column;
+      @include Responsive(tablet){
+        max-width: 25rem !important;
+        min-width: 20rem !important;
+        cursor: grab !important;
+      }
+      @include Responsive(phone){
+        max-width: 15rem !important;
+      }
+      
+      
+    }
+    &-over{
+        @include Responsive(tablet){
+          border-left: 1px solid $gray-300;
+        }
+        
+      }
+    &-price{
+      margin-top: auto
+    }
+  }
+  &__head {
+    @include centerizeTag(center,start);
+  }
+
+}

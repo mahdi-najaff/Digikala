@@ -1,0 +1,14 @@
+.market {
+  &__content {
+    &-caption{
+      max-width: 12rem !important;
+    }
+    &-img {
+      width: 8rem;
+      padding: 0.7rem;
+    }
+    &-text {
+      padding: 0.3rem 0.8rem;
+    }
+  }
+}

@@ -1,0 +1,18 @@
+.brand {
+  &__content{
+    @include Responsive(tablet){
+      display: grid;
+      grid-template-columns: repeat(5,1fr);
+      justify-items: center;
+      row-gap: 2rem;
+      max-width: 100% !important;
+    }
+  }
+  &__item {
+    max-width: 7.5rem;
+    &-more {
+      width: 7.5rem;
+      height: 7.5rem;
+    }
+  }
+}

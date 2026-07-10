@@ -1,0 +1,39 @@
+* {
+  direction: rtl;
+}
+html {
+  font-size: 62.5%;
+   @include Responsive(tabletL) {
+    font-size: 58%;
+  }
+   @include Responsive(tablet) {
+    font-size: 56.25%;
+  }
+   @include Responsive(phoneL) {
+    font-size: 50%;
+  }
+
+  @include Responsive(phone) {
+    font-size: 43.75%;
+  }
+}
+
+a {
+  text-decoration: none;
+}
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+p {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  --bs-body-font-size: 1.6rem;
+  --bs-body-font-family: IranSans;
+  --bs-body-font-weight: bold;
+  --bs-body-color: #101010;
+}

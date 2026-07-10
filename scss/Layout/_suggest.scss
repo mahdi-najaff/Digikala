@@ -1,0 +1,20 @@
+.suggest {
+  &__content{
+    @include Responsive(tablet){
+      overflow-x:auto;
+    }
+    &-head{
+      min-height: 9rem;
+    }
+  }
+  &__box {
+    gap: 1px;
+    background: $gray-300;
+    &-item {
+      width: 11rem;
+      height: auto;
+      width: calc(50% - 0.5px);
+      background: #fff;
+    }
+  }
+}

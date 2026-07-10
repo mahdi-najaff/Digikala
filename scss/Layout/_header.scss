@@ -1,0 +1,89 @@
+.header {
+  box-shadow: 0 0 1.2rem rgba(0, 0, 0, 0.3);
+  &__nav{
+    @include Responsive(tablet){
+      width: 100% !important;
+      height: 25px !important;
+    }
+  }
+  &__search {
+    flex: 1;
+    &-logo{
+      @include Responsive(tabletL){
+        display: none;
+      }
+    }
+    &-box{
+      width: 100%;
+      position: relative;
+      @include centerizeTag(start, start);
+    }
+    &-input {
+      width: 100%;
+      max-width: 60rem;
+      @include Responsive(tabletL){
+        max-width: 100%;
+        margin-left: 2rem;
+      }
+      
+      
+    }
+    &-icon {
+      position:absolute;
+      right:1.5rem;
+      top:50%;
+      transform:translateY(-50%);
+      }
+    
+    &-bg{
+      display: none;
+      @include Responsive(tabletL){
+        display: block;
+        width: 10%;
+        position:absolute;
+        top:50%;
+        transform:translateY(-50%);
+        right:13rem;
+      }
+    }
+  }
+  &__sign {
+    &-box{
+      @include Responsive(tabletL){
+        display: none;
+      }
+    }
+    &-space {
+      width: 0.2rem;
+      height: 1.5rem;
+      background-color: #101010;
+    }
+    &-line {
+      display: flex;
+      width: 0.1rem;
+      height: 2.8rem;
+      background-color: $gray-400;
+      color: #101010;
+      @include Responsive(tabletL){
+        display: none;
+      }
+    }
+    &-shop{
+      @include Responsive(tabletL){
+        display: none;
+      }
+    }
+  }
+}
+.navbar {
+  &__line {
+    width: 0.1rem;
+    height: 2rem;
+    background-color: $gray-400;
+    &-location{
+      @include Responsive(tabletL){
+        display: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+.story {
+  &__content{
+    @include Responsive(tablet){
+      max-width: 95% !important;
+      cursor: grab;
+    }
+  }
+  &__items {
+    width: 10.1rem;
+    height: 10.1rem;
+    background: linear-gradient(
+      120deg,
+      $purple,
+      $primary,
+      $indigo,
+      $swiper-light
+    );
+  }
+  &__item {
+    width: 10rem;
+    height: 10rem;
+    &-text {
+      max-width: 10rem;
+      @include lineBreak();
+    }
+  }
+  &__button {
+    &-next {
+      width: 5rem;
+      height: 5rem;
+      color: $swiper;
+      position: absolute;
+      top: 5rem;
+      left: 1rem;
+      z-index: 10;
+      transition: all 0.2s ease-in;
+      &:hover {
+        color: $swiper-light;
+      }
+    }
+    &-prev {
+      width: 5rem;
+      height: 5rem;
+      color: $swiper;
+      position: absolute;
+      top: 5rem;
+      right: 1rem;
+      z-index: 10;
+      transition: all 0.2s ease-in;
+      &:hover {
+        color: $swiper-light;
+      }
+    }
+  }
+}
+.story__button-next.swiper-button-disabled,
+.story__button-prev.swiper-button-disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+//
+//  <div
+//               class="story__button-next bg-gray-100 rounded-circle border border-1 border-gray-500 flex-center fs-3"
+//             >
+//               <i class="fas fa-chevron-left"></i>
+//             </div>
+//             <div
+//               class="story__button-prev bg-gray-100 rounded-circle border border-1 border-gray-500 flex-center fs-3"
+//             >
+//               <i class="fas fa-chevron-right"></i>
+//             </div>

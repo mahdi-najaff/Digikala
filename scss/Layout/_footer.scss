@@ -1,0 +1,35 @@
+.footer{
+    &__email{
+        &::placeholder{
+            font-size: 1.7rem;
+            color: $gray-400;
+        }
+        &-btn{
+            width: 21%;
+            height: auto;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.7rem;
+            border-radius: 10%;
+            color: white;
+            font-weight: 500;
+        }
+    }
+    &__caption{
+        max-height: 13rem;
+        overflow: hidden;
+        line-height: 3rem;
+        &-img{
+            width: 15rem;
+            height: 14rem;
+            
+        }
+    }
+    &__category{
+        width: 11% !important;
+        height: 10rem;
+        @include centerizeTag();
+    
+        
+    }
+}

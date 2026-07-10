@@ -1,0 +1,22 @@
+.sell {
+  &__head{
+    @include Responsive(phoneL){
+      @include centerizeTag(space-between,center);
+    }
+  }
+
+  &__content{
+    &-item{
+     flex-direction: column;
+     display: flex;
+     min-width: 30rem !important;
+     @include Responsive(tablet){
+      cursor: grab;
+     }
+    }
+  }
+  &__item {
+    &-img {
+    }
+  }
+}

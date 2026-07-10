@@ -1,0 +1,22 @@
+.digiplus{
+    &__content{
+        border-radius: 1rem;
+        @include Responsive(tablet){
+            border-radius: 0 !important;
+        }
+        &-pic{
+            @include Responsive(tablet){
+                width: 100% !important;
+               display: flex !important;
+               justify-content: end !important;
+                position: static !important;
+            }
+            
+        }
+        &-item{
+            @include Responsive (tablet){
+                cursor: grab !important;
+            }
+        }
+    }
+}

@@ -1,0 +1,62 @@
+@mixin centerizeTag($justify: center, $align: center) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+@mixin positionCenter() {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+@mixin lineBreak($line: 2) {
+  display: -webkit-box;
+  -webkit-line-clamp: $line;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+//*----- Responsive BreakPoints
+
+//! --- 0-576px ---> Phone 
+//! --- 576px-768px ---> PhoneL 
+//! --- 768px-992px ---> Tablet 
+//! --- 992px-1200px ---> TabletL 
+//! --- 1200px-1800px ---> Laptop 
+
+// * Phone BreakPoint------>
+
+@mixin Responsive ($breakpoint){
+
+    // * Phone BreakPoint------> 576px ~ 36em
+  @if $breakpoint==phone {
+  @media only screen and (max-width: 36em) {
+    @content;
+  }
+  }
+  // * PhoneL BreakPoint------> 768px ~ 48em
+  @if $breakpoint==phoneL {
+    @media only screen and (max-width: 48em) {
+      @content;
+    }
+  }
+  // * tablet BreakPoint------> 992px ~ 62em
+  @if $breakpoint==tablet {
+    @media only screen and (max-width: 62em) {
+      @content;
+    }
+  }
+  // * tabletL BreakPoint------> 1200px ~ 75em
+  @if $breakpoint==tabletL {
+    @media only screen and (max-width: 75em) {
+      @content;
+    }
+  }
+  // * laptop BreakPoint------> 1800px ~ 112.5em
+  @if $breakpoint==laptop {
+    @media only screen and (max-width: 112.5em) {
+      @content;
+    }
+  }
+}

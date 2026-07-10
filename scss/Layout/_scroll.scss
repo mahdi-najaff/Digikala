@@ -1,0 +1,46 @@
+.scroll {
+  &__content{
+    @include Responsive(tablet){
+      max-width: 100% !important;
+      
+    }
+    &-item{
+      @include Responsive(tablet){
+        border-radius: 0 !important;
+      }
+    }
+  }
+  &__slide {
+    width: 18rem !important;
+    height: 28rem !important;
+    gap: 0.7rem;
+    @include Responsive(tablet){
+      cursor: grab;
+    }
+    &-item {
+      
+    }
+    &-caption {
+      min-height: 4.5rem !important;
+    }
+    &-icon {
+      padding: 1.8rem 1.6rem 1.8rem 1.6rem !important;
+      cursor: pointer;
+    }
+  }
+  &__button {
+    width: 4rem;
+    height: 4rem;
+    padding: 1.2rem;
+    background-color: white;
+    border: 0.1rem solid $gray-400;
+    border-radius: 100%;
+    cursor: pointer;
+    color: $subtitle;
+    transition: all 0.2s ease-in;
+    @include centerizeTag();
+    &:hover {
+      color: $gray-600;
+    }
+  }
+}

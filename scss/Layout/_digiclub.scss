@@ -1,0 +1,23 @@
+.digiclub {
+  &__content {
+    background: linear-gradient(
+      45deg,
+      $success 10%,
+      rgb(12, 224, 231) 65%,
+      rgb(45, 250, 250)
+    );
+    &-items{
+      @include Responsive(phone){
+        flex-direction: column !important;
+      }
+    }
+    &-item{
+      max-height: 12rem;
+      @include centerizeTag();
+      @include Responsive(phoneL){
+        max-height: 10rem;
+    }
+  }
+
+}
+}

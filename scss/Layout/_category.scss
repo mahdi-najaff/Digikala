@@ -1,0 +1,28 @@
+.category {
+  &__content {
+    width:auto;
+    min-width: 14rem !important;
+    @include Responsive(tablet){
+      cursor: grab;
+    }
+    &-img {
+      width: 100% !important;
+      max-width: 12rem;
+      height: auto;
+    }
+  }
+  &__button {
+    width: 4rem;
+    height: 4rem;
+    padding: 1.2rem;
+    background-color: white;
+    border: 0.1rem solid $gray-400;
+    border-radius: 100%;
+    cursor: pointer;
+    color: $subtitle;
+    transition: all 0.2s ease-in;
+    &:hover {
+      color: $gray-600;
+    }
+  }
+}

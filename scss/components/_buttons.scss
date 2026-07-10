@@ -1,0 +1,20 @@
+.buttons {
+  width: 4rem;
+  height: 4rem;
+  padding: 1.2rem;
+  background-color: white;
+  border: 0.1rem solid $gray-400;
+  border-radius: 100%;
+  cursor: pointer;
+  color: $subtitle;
+  transition: all 0.2s ease-in;
+  &:hover {
+    color: $gray-600;
+  }
+}
+.swiper-button-next::after{
+  font-size: 1.2rem !important;
+}
+.swiper-button-prev::after{
+  font-size: 1.2rem !important;
+}

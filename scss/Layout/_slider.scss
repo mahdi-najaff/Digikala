@@ -1,0 +1,29 @@
+.slider {
+  &__pic{
+    min-height: 256px;
+    @include Responsive(tablet){
+      cursor: grab;
+    }
+  }
+  &__navigation {
+    width: 10rem;
+    bottom: 5rem;
+    right: 8rem;
+
+    &-button {
+      background-color: $gray-100;
+      width: 4rem;
+      height: 4rem;
+      border: 1px solid $gray-400;
+      @include centerizeTag();
+      border-radius: 100%;
+      padding: 1.2rem;
+      color: $swiper;
+      transition: all 0.2s ease-in;
+      cursor: pointer;
+      &:hover {
+        color: $swiper-light;
+      }
+    }
+  }
+}
